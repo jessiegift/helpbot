@@ -31,10 +31,9 @@ The system prompt is what keeps HelpBot focused. If someone asks about something
 ## Tech Stack
 
 - Node.js
-- Express.js
 - Azure AI Foundry
 - Azure App Service
-- HTML, CSS, JavaScript
+- HTML, JavaScript
 
 ## What's Next
 
